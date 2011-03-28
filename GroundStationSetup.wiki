@@ -4,7 +4,7 @@
 
 First, make sure that you have the ardupilotone source code by pasting the following URL into your terminal (make sure that you modify the email address below):
 
-svn checkout https://ardupilotone.googlecode.com/svn/trunk/ ardupilotone --username yourEmail@yourHost.com
+ svn checkout https://ardupilotone.googlecode.com/svn/trunk/ ardupilotone --username yourEmail@yourHost.com
 
 In order to download the necessary qgroundcontrol source files, you will need to copy the following URL into your terminal
 
