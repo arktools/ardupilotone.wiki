@@ -4,4 +4,4 @@
  * [Introduction Introduction]
  * [Quick Quick Start Guide]
  * [VideoGuides Video Guides]
- * [Ground Station Setup]
+ * [GroundStationSetup]
