@@ -12,8 +12,8 @@
  # 3/30/2011 : Hardware in the Loop (no waypoints), Scicoslab (Olvier,Nick)
 
 == Ground Vehicle  Dynamics/ Control ==
-# 3/31/2011 : Control design and testing.  (James)
-# 4/1/2011 : Video fo Ground Vehicle (James)
+ # 3/31/2011 : Control design and testing.  (James) 
+ # 4/1/2011 : Video fo Ground Vehicle (James)
 
 == Sensors ==
  # 3/31/2011 : Testing ultrasonic sensor with APM library. (Vinayak)
