@@ -6,7 +6,7 @@ First, make sure that you have the ardupilotone source code by pasting the follo
 
  svn checkout https://ardupilotone.googlecode.com/svn/trunk/ ardupilotone --username yourEmail@yourHost.com
 
-In order to download the necessary qgroundcontrol source files, you will need to copy the following URL into your terminal
+In order to download the qgroundcontrol source files, you will need to copy the following URL into your terminal
 
  git clone https://github.com/pixhawk/qgroundcontrol.git
 
