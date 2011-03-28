@@ -1,0 +1,14 @@
+#summary One-sentence summary of this page.
+
+= Introduction =
+In order to use qgroundcontrol, you will need to copy the following URL into your terminal
+
+ git clone https://github.com/pixhawk/qgroundcontrol.git
+
+
+= Details =
+
+Add your content here.  Format your content with:
+  * Text in *bold* or _italic_
+  * Headings, paragraphs, and lists
+  * Automatic links to other wiki pages
