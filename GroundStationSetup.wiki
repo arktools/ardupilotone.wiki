@@ -9,11 +9,3 @@ First, make sure that you have the ardupilotone source code by pasting the follo
 In order to download the qgroundcontrol source files, you will need to copy the following URL into your terminal
 
  git clone https://github.com/pixhawk/qgroundcontrol.git
-
-
-= Details =
-
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
