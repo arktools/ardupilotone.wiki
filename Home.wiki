@@ -3,7 +3,7 @@
 = Getting Started =
 
 == Eclipse ==
- # import the team settings file, which can be downloaded from the svn,    ArduPilotOne.prf, this will import the svn repository.
+ # import the team settings file, which can be downloaded from the svn,    !ArduPilotOne.prf, this will import the svn repository.
 
 == Arduino ==
  # clone the repository
