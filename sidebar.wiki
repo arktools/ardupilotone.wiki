@@ -1,3 +1,4 @@
 == !ArduPilotOne Wiki ==
  * [Home]
- * [GettingStarted]
+ * [Setup]
+ * [RoadMap]
