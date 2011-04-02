@@ -3,19 +3,19 @@
 = Milestones =
 
 == Common Code  ==
- # 3/29/2011 : Parameters (James, Nick)
- # 3/29/2011 : Command send/receive, mavlink_command_t Vector (James)
- # 3/30/2011 : Waypoint guidance (James)
+ # DONE 3/29/2011 : Parameters (James, Nick)
+ # 4/2/2011 : Command send/receive, mavlink_command_t Vector (James)
+ # 4/2/2011 : Waypoint guidance (James)
 
 == Quadrotor ==
- # 3/29/2011 : Implement sciocslab quad controller in controllers.h ArduPilotOne file. (Oliver)
- # 3/30/2011 : Hardware in the Loop (no waypoints), Scicoslab (Olvier,Nick)
+ # 4/4/2011 : Implement sciocslab quad controller in controllers.h ArduPilotOne file. (Oliver)
+ # 4/4/2011 : Hardware in the Loop (no waypoints), Scicoslab (Olvier,Nick)
 
 == Ground Vehicle  Dynamics/ Control ==
- # 3/31/2011 : Control design and testing.  (James) 
- # 4/1/2011 : Video fo Ground Vehicle (James)
+ # 4/2/2011 : Control design and testing.  (James) 
+ # 4/2/2011 : Video fo Ground Vehicle (James)
 
 == Sensors ==
- # 3/31/2011 : Testing ultrasonic sensor with APM library. (Vinayak)
- # 3/31/2011 : Pressure Sensor ( port APM code), Initializing home altitude. (Vinayak)
+ # DONE 3/31/2011 : Testing ultrasonic sensor with APM library. (Vinayak)
+ # 4/4/2011 : Pressure Sensor ( port APM code), Initializing home altitude. (Vinayak)
  # Help APM get AP_Mouse library running (Vinayak)
