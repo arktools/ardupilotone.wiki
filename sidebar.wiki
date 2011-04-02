@@ -1,5 +1,5 @@
 == !ArduPilotOne Wiki ==
- * [Hpme]
+ * [Home]
 
  * *Setup*
  * [GettingStarted]
