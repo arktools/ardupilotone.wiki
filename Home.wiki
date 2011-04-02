@@ -4,6 +4,7 @@
 
 == Eclipse ==
  # import the team settings file, which can be downloaded from the svn,    !ArduPilotOne.prf, this will import the svn repository.
+[http://code.google.com/p/ardupilotone/source/browse/trunk/ArduPilotOne.psf ArduPilotOne.psf]
 
 == Arduino ==
  # clone the repository
