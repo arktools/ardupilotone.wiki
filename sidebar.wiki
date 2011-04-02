@@ -1,7 +1,4 @@
 == !ArduPilotOne Wiki ==
 
  * *Setup*
- * [Introduction Introduction]
- * [Quick Quick Start Guide]
- * [VideoGuides Video Guides]
- * [GroundStationSetup]
+ * [GettingStarted]
