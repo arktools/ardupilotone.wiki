@@ -5,7 +5,7 @@
 == Common Code  ==
  # DONE 3/29/2011 : Parameters (James, Nick)
  # DONE 4/2/2011 : Command send/receive, mavlink_command_t Vector (James)
- # 4/2/2011 : Waypoint guidance (James)
+ # 4/4/2011 : Waypoint guidance (James)
 
 == Quadrotor ==
  # 4/7/2011 : Implement sciocslab quad controller in controllers.h ArduPilotOne file. (Oliver)
