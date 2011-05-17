@@ -5,15 +5,15 @@
 == Common Code  ==
  # DONE 3/29/2011 : Parameters (James, Nick)
  # DONE 4/2/2011 : Command send/receive, mavlink_command_t Vector (James)
- # 4/4/2011 : Waypoint guidance (James)
+ # DONE 4/4/2011 : Waypoint guidance (James)
 
 == Quadrotor ==
- # 4/7/2011 : Implement sciocslab quad controller in controllers.h ArduPilotOne file. (Oliver)
+ # DONE 4/7/2011 : Implement sciocslab quad controller in controllers.h ArduPilotOne file. (Oliver)
  # 4/11/2011 : Hardware in the Loop (no waypoints), Scicoslab (Olvier,Nick)
 
 == Ground Vehicle  Dynamics/ Control ==
- # 4/4/2011 : Control design and testing.  (James) 
- # 4/4/2011 : Video fo Ground Vehicle (James)
+ # DONE 4/4/2011 : Control design and testing.  (James) 
+ # DONE 4/4/2011 : Video fo Ground Vehicle (James)
 
 == Sensors ==
  # DONE 3/31/2011 : Testing ultrasonic sensor with APM library. (Vinayak)
