@@ -7,6 +7,6 @@
  # download it here: http://ardupilotone.googlecode.com/svn/trunk/ArduPilotOne.psf
 
 == Arduino ==
- # clone the repository
+ # clone the repository using svn as shown here: http://code.google.com/p/ardupilotone/source/checkout
  # set your sketchbook folder to the repository
  # compile and run
