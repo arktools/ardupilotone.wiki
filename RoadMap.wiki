@@ -9,7 +9,8 @@
 
 == Quadrotor ==
  # DONE 4/7/2011 : Implement sciocslab quad controller in controllers.h ArduPilotOne file. (Oliver)
- # 4/11/2011 : Hardware in the Loop (no waypoints), Scicoslab (Olvier,Nick)
+ # DONE 4/11/2011 : Hardware in the Loop (no waypoints), Scicoslab (Olvier,Nick)
+ # DONE 6/23/2011 : Stabilized manual quadrotor flight. 
 
 == Ground Vehicle  Dynamics/ Control ==
  # DONE 4/4/2011 : Control design and testing.  (James) 
