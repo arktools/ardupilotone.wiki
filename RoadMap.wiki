@@ -3,19 +3,19 @@
 = Milestones =
 
 == Already working ==
-1. ArduRover/ArduBoat way-point navigation on qgroundcontrol.
-2. ArduQuad stabilization and manual flight for Arducopter.
+ # rover/ boat way-point navigation on qgroundcontrol.
+ # quadrotor stabilization and manual flight for arducopter.
 
 == Goals for Beta Release ==
  # Test way-point navigation on qgroundcontrol/ hk gcs.
- # Test ArduRover obstacle avoidance.
+ # Test rover obstacle avoidance.
  # Determine preset gain files for typical rc cars.
  # Determine preset gain files for typical rc boats.
  # Test quad stabilization and manual flight.
  # Determine stabilizing gains for typical quads.
 
 == Goals for 1.0 ==
- # Close ArduQuad navigation loop on top of the stabilization loop and test way-point navigation.
+ # Close quadrotor navigation loop on top of the stabilization loop and test way-point navigation.
 
 
 = Old Milestones = 
