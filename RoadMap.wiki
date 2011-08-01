@@ -2,6 +2,24 @@
 
 = Milestones =
 
+== Already working ==
+1. ArduRover/ArduBoat way-point navigation on qgroundcontrol.
+2. ArduQuad stabilization and manual flight for Arducopter.
+
+== Goals for Beta Release ==
+ # Test way-point navigation on qgroundcontrol/ hk gcs.
+ # Test ArduRover obstacle avoidance.
+ # Determine preset gain files for typical rc cars.
+ # Determine preset gain files for typical rc boats.
+ # Test quad stabilization and manual flight.
+ # Determine stabilizing gains for typical quads.
+
+== Goals for 1.0 ==
+ # Close ArduQuad navigation loop on top of the stabilization loop and test way-point navigation.
+
+
+= Old Milestones = 
+
 == Common Code  ==
  # DONE 3/29/2011 : Parameters (James, Nick)
  # DONE 4/2/2011 : Command send/receive, mavlink_command_t Vector (James)
