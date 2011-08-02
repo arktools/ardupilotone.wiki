@@ -8,7 +8,8 @@
 
 == Goals for Beta Release ==
  # Test way-point navigation on qgroundcontrol/ hk gcs.
- # Test rover obstacle avoidance.
+ # Test rover obstacle avoidance. (ultrasonice ranger finders)
+ # Determine preset gain files for typical rc airplanes.
  # Determine preset gain files for typical rc cars.
  # Determine preset gain files for typical rc boats.
  # Test quad stabilization and manual flight.
