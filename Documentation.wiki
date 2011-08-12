@@ -1,9 +1,22 @@
 #summary Documentation for ArduPilotOne
 
-= Radio Modes =
+= Radio Channel Modes =
 
  * RC_MODE_IN:The user can send signals with the remote controller (i.e. bank angle for a quad)
 
  * RC_MODE_OUT: The user cannot directly control this signal, it goes directly to a servo (i.e. motor pwm for a quad)
 
  * RC_MODE_INOUT: The user can send the signal directly. It is also directly output to a servo.
+
+= Required Hardware =
+
+ * ArduPilotMega
+ * ArduPilotMega IMU Board
+ * DIY Drones magnetometer board.
+ * DIY Drones gps. (MTK recommended)
+
+= Rover Setup =
+
+== Wiring ==
+
+Most rovers speed controllers will not supply the necessary current to power the ardupilot, sensors, and steering servos. This will result in brown outs during times of high steering usage. To avoid this problem it is recommended to desolder the SJ1 jumper and use a 7.2 volt (2 cell) lipo battery to power the autopilot.
