@@ -1,13 +1,1 @@
 #summary Introduction
-
-= Getting Started =
-
-== Eclipse ==
- # import the team settings file, which can be downloaded from the svn,    !ArduPilotOne.prf, this will import the svn repository.
- # download it here: http://ardupilotone.googlecode.com/svn/trunk/ArduPilotOne.psf
-
-== Arduino ==
- # clone the repository using svn as shown here: http://code.google.com/p/ardupilotone/source/checkout
- # set your sketchbook folder to the repository
- # select a sketch (arduquad/ arduboat/ arduplane/ ardurover)
- # compile and run
