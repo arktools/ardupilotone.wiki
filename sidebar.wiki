@@ -2,3 +2,21 @@
  * [Home]
  * [RoadMap]
  * [Documentation]
+
+#sidebar TableOfContents
+
+ * [GettingStarted Getting Started]
+  * [Components Components]
+  * [Assembly Assembly]
+  * [Installation Installation]
+   * [Rover Rover]
+   * [Plane Plane]
+   * [Quadcopter Quadcopter]
+   * [Boat Boat]
+  * [Software Software]
+   * [Arduino Arduino]
+    * [GetSoftwareArd Get Software]
+    * [UploadingCode Uploading Code]
+   * [QGroundControl QGround Control]
+    * [GetSoftwareQGC Get Software]
+    * [Setup Setup]
