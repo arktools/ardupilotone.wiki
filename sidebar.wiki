@@ -2,9 +2,6 @@
  * [Home]
  * [RoadMap]
  * [Documentation]
-
-#sidebar TableOfContents
-
  * [GettingStarted Getting Started]
   * [Components Components]
   * [Assembly Assembly]
