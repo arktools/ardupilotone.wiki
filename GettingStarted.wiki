@@ -1,9 +1,3 @@
 #summary Basic Setup and Installation of Ardupilotone
 
 = Getting Started =
-
-== Arduino ==
- # clone the repository using svn as shown here: http://code.google.com/p/ardupilotone/source/checkout
- # set your sketchbook folder to the repository
- # select a sketch (arduquad/ arduboat/ arduplane/ ardurover)
- # compile and run
