@@ -1,0 +1,8 @@
+#summary Required Hardware Components
+
+= Required Hardware =
+
+ * ArduPilotMega
+ * ArduPilotMega Inertial Measurement Unit (IMU) Board
+ * DIY Drones Triple Axis Magnetometer Board ([http://store.diydrones.com/HMC5883L_Triple_Axis_Magnetometer_p/br-hmc5883-01.htm HMC5883L])
+ * DIY Drones GPS ([http://store.diydrones.com/MediaTek_MT3329_GPS_10Hz_Adapter_Basic_p/mt3329-02.htm MediaTek MT3329 GPS 10Hz + Adapter Basic] _Recommended_)
