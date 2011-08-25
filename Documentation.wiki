@@ -20,13 +20,6 @@
 
  * RC_MODE_INOUT: The user can send the signal directly. It is also directly output to a servo.
 
-= Required Hardware =
-
- * ArduPilotMega
- * ArduPilotMega IMU Board
- * DIY Drones magnetometer board.
- * DIY Drones gps. (MTK recommended)
-
 = Rover Setup =
 
 == Wiring ==
