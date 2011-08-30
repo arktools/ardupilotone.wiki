@@ -1,13 +1,14 @@
 #summary One-sentence summary of this page.
 
-= Assembly =
+= Completing the ArduPilot Mega hardware =
 
-Add your content here.
+Please follow the assembly guide for the ArduPilot Mega at this page:
+http://code.google.com/p/ardupilot-mega/wiki/Assembly
 
+= Different Vehicular Setup =
+Since ArduPilotOne supports multiple types of vehicles, the follow sites explain the assembly for each individual type:
 
-= Details =
-
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
+ * [Rover]
+ * [Quat]
+ * [Plane]
+ * [Boat] 
