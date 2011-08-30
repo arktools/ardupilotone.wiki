@@ -2,4 +2,4 @@
 
 = Troubleshooting =
 
-Solutions to some of the more common problems: 
+Solutions to some common problems: 
