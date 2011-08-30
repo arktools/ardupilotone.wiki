@@ -1,0 +1,13 @@
+#summary One-sentence summary of this page.
+
+= Rover Setup =
+
+Sensors used:
+  * GPS
+  * Gyroscopes
+  * Accelerometers
+  * Compass
+ 
+
+= Connecting your RC =
+
