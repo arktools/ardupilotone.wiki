@@ -23,4 +23,4 @@
    * [Mavsim Mavsim]
  * [Troubleshooting]
  * [Debug Debugging]
-  * [Fuses Enabling Debug Fuese]
+  * [Fuses Enabling Debug Fuses]
