@@ -1,0 +1,7 @@
+#summary Enabling JTAG and On Chip Debug Enable Fuses
+
+= Enabling Debug Fuses =
+
+Before debugging, the JTAG and On Chip Debug Enable Fuses have to be programmed in the ATMega 1280 or ATMega 2560 board. This section walks through the connections and steps of this procedure.
+
+_Note: This section assumes you have the required hardware prescribed on the main [Debug Debugging] page.
