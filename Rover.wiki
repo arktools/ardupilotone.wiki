@@ -7,7 +7,14 @@ Sensors used:
   * Gyroscopes
   * Accelerometers
   * Compass
- 
 
 = Connecting your RC =
+The following diagram shows how to connect your RC components to the ArduPilotMega. 
 
+http://ardupilotone.googlecode.com/svn/images/ArduPilotOne_RC_Rover.jpg
+Please not that his setup assumes that your speed controller is able to power the autopilot. 
+
+
+= Component placement and orientation of ArduCopterMega =
+http://ardupilotone.googlecode.com/svn/images/IMG_5884_small.JPG
+The picture does not show the compass which usually sits on the I2C-port in the upper left corner. Connected cables from left to right: rc receiver mode channel, rc receiver throttle channel, rc receiver steering channel, output to speed controller, output to steering servo.
