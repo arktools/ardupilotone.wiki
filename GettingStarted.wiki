@@ -9,7 +9,7 @@ Please follow the assembly guide for the !ArduPilotMega at this page:
 http://code.google.com/p/ardupilot-mega/wiki/Assembly
 
 = Different Vehicular Assemblies =
-Since ArduPilotOne supports multiple types of vehicles, the follow sites explain the assembly for each individual type:
+Since !ArduPilotOne supports multiple types of vehicles, the follow sites explain the assembly for each individual type:
 
  * Rover ([RAssembly Assembly], [RConfiguration Configuration])
  * Plane ([PAssembly Assembly], [PConfiguration Configuration])
