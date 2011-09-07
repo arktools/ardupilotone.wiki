@@ -11,7 +11,7 @@ http://code.google.com/p/ardupilot-mega/wiki/Assembly
 = Different Vehicular Assemblies =
 Since ArduPilotOne supports multiple types of vehicles, the follow sites explain the assembly for each individual type:
 
- * [Rover]
- * [Plane]
- * [Quadrocopter]
- * [Boat] 
+ * Rover ([RAssembly Assembly],[RConfiguration Configuration])
+ * Plane ([PAssembly Assembly],[PConfiguration Configuration])
+ * Quadrocopter ([QAssembly Assembly],[QConfiguration Configuration])
+ * Boat ([QAssembly Assembly],[BConfiguration Configuration])
