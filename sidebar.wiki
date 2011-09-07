@@ -4,7 +4,6 @@
  * [Documentation]
  * [GettingStarted Getting Started]
   * [Components Components]
-  * [Assembly Assembly]
   * [Rover Rover]
     * [RAssembly Assembly]
     * [RConfiguration Configuration]
