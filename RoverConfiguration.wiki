@@ -24,7 +24,7 @@ The proposed position to include it is indicated with the following code snippet
  * myRover.h
  *
  *  Created on: Sep 4, 2011
- *      Author: niklas.goddemeier
+ *      Author: niklas.goddemeier based on jgoppert
  */
 
 #ifndef CNIROVER_H_
