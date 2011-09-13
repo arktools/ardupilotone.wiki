@@ -21,14 +21,14 @@ ArduPilotOne is the underlying library employed for all the vehicles. Preconfigu
   * [Assembly](BoatAssembly)
   * [Configuration](BoatConfiguration)
 * [Installation]]
-  * [[GetSoftwareEclipse Eclipse]]
-  * [[GetSoftwareArd Arduino]]
-  * [[GetQTCMake QT Creator with CMake]]
-  * [[GSSoftware Ground Station Software]]    
-  * [[QGroundControl QGround Control]]
-* [HILTesting Hardware-In-Loop Testing]]
-  * [[HILSoftware Software]]
-  * [[Mavsim Mavsim]]
+  * [Eclipse](GetSoftwareEclipse)
+  * [Arduino](GetSoftwareArd)
+  * [QT Creator with CMake](GetQTCMake)
+  * [Ground Station Software](GSSoftware)
+  * [QGround Control](QGroundControl)
+* [Hardware-In-Loop Testing](HILTesting)
+  * [Software](HILSoftware)
+  * [[Mavsim]]]
 * [[Troubleshooting]]
-  * [[Debug Debugging]]
-  * [[Fuses Enabling Debug Fuses]]
+  * [Debugging](Debug)
+  * [Enabling Debug Fuses](Fuses)
