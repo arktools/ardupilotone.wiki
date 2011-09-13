@@ -1,6 +1,4 @@
-#summary One-sentence summary of this page.
-
-= Ground Station Software =
+#Ground Station Software
 
 
 == Get it ==
