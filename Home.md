@@ -20,7 +20,7 @@ ArduPilotOne is the underlying library employed for all the vehicles. Preconfigu
 * Boat
   * [Assembly](BoatAssembly)
   * [Configuration](BoatConfiguration)
-* [Installation]]
+* Installation
   * [Eclipse](GetSoftwareEclipse)
   * [Arduino](GetSoftwareArd)
   * [QT Creator with CMake](GetQTCMake)
