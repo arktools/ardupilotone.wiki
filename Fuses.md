@@ -1,5 +1,3 @@
-#summary Enabling JTAG and On Chip Debug Enable Fuses
-
 = Enabling Debug Fuses =
 
 ==Introduction==
