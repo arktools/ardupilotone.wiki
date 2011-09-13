@@ -1,6 +1,4 @@
-#summary One-sentence summary of this page.
-
-= Troubleshooting =
+# Troubleshooting
 
 Solutions to some common problems: 
 
