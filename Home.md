@@ -28,7 +28,7 @@ ArduPilotOne is the underlying library employed for all the vehicles. Preconfigu
   * [QGround Control](QGroundControl)
 * [Hardware-In-Loop Testing](HILTesting)
   * [Software](HILSoftware)
-  * [[Mavsim]]]
+  * [[Mavsim]]
 * [[Troubleshooting]]
   * [Debugging](Debug)
   * [Enabling Debug Fuses](Fuses)
