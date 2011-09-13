@@ -1,6 +1,3 @@
-#summary Debugging with Hardware Debugger
-
-
 = Debugging with a Hardware Debugger =
 
 This section addresses the steps involved in setting up a Hardware Debugger to debug your code.
