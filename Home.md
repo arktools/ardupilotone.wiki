@@ -6,21 +6,21 @@ ArduPilotOne is the underlying library employed for all the vehicles. Preconfigu
  * [[Home]]
  * [[RoadMap]]
  * [[Documentation]]
- * [[GettingStarted Getting Started]]
-  * [[Components Components]]
-  * [[Rover Rover]]
-    * [[RAssembly Assembly]]
-    * [[RoverConfiguration Configuration]]
-  * [[Plane Plane]]
-    * [[PlaneAssembly Assembly]]
-    * [[PlaneConfiguration Configuration]]
-  * [[Quadcopter Quadcopter]]
-    * [[QuadAssembly Assembly]]
-    * [[QuadConfiguration Configuration]]
-  * [[Boat Boat]]
-    * [[BoatAssembly Assembly]]
-    * [[BoatConfiguration Configuration]]
-  * [Installation IDE Installation]]
+ * [Getting Started](GettingStarted)
+  * [[Components]]
+  * [[Rover]]
+    * [Assembly](RAssembly)
+    * [Configuration](RoverConfiguration)
+  * [[Plane]]
+    * [Assembly](PlaneAssembly)
+    * [Configuration](PlaneConfiguration)
+  * [[Quadcopter]]
+    * [Asembly](QuadAssembly)
+    * [Configuration](QuadConfiguration)
+  * [[Boat]]
+    * [Assembly](BoatAssembly)
+    * [Configuration](BoatConfiguration)
+  * [Installation]]
     * [[GetSoftwareEclipse Eclipse]]
     * [[GetSoftwareArd Arduino]]
     * [[GetQTCMake QT Creator with CMake]]
