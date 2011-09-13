@@ -1,4 +1,4 @@
-#summary Basic Setup and Installation of Ardupilotone
+#Basic Setup and Installation of Ardupilotone
 
 = Getting Started =
 
