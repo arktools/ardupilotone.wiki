@@ -8,16 +8,16 @@ ArduPilotOne is the underlying library employed for all the vehicles. Preconfigu
 * [[Documentation]]
 * [Getting Started](GettingStarted)
  * [[Components]]
-* [[Rover]]
+* Rover
   * [Assembly](RAssembly)
   * [Configuration](RoverConfiguration)
-* [[Plane]]
+* Plane
   * [Assembly](PlaneAssembly)
   * [Configuration](PlaneConfiguration)
-* [[Quadcopter]]
+* Quadcopter
   * [Asembly](QuadAssembly)
   * [Configuration](QuadConfiguration)
-* [[Boat]]
+* Boat
   * [Assembly](BoatAssembly)
   * [Configuration](BoatConfiguration)
 * [Installation]]
