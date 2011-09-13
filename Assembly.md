@@ -1,6 +1,4 @@
-#summary One-sentence summary of this page.
-
-= Completing the ArduPilot Mega hardware =
+#Completing the ArduPilot Mega hardware
 
 Please follow the assembly guide for the ArduPilot Mega at this page:
 http://code.google.com/p/ardupilot-mega/wiki/Assembly
