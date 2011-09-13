@@ -1,6 +1,4 @@
-#summary Setting up a rover.
-
-= Rover Setup =
+#Rover Setup
 
 Sensors used:
   * GPS
