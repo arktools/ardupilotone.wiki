@@ -1,4 +1,4 @@
-#summary Acquiring Ardupilotone for Eclipse
+#Acquiring Ardupilotone for Eclipse
 
 = Eclipse =
  # Download !ArduPilotOne.psf  [http://ardupilotone.googlecode.com/svn/trunk/ArduPilotOne.psf here]
