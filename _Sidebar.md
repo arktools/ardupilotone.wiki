@@ -2,7 +2,7 @@
 ## [Getting Started](/arktools/ardupilotone/wiki/GettingStarted)
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
 ## [[Installation]]
-## [[Users Manual]]
+## [[Manual]]
 ***
 ## [[Rover]]
 ## [[Plane]]
