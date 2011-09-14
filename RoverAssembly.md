@@ -1,4 +1,5 @@
 #Rover Assembly
+[[figures/stampede.jpg]]
 
 ###Sensors used:
 * GPS  
