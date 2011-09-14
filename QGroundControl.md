@@ -5,3 +5,5 @@
 
 
 ##Configuration
+
+[QGround Control](/arktools/ardupilotone/wiki/QGroundControl)
