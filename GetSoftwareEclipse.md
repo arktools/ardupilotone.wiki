@@ -1,5 +1,5 @@
-#Acquiring Ardupilotone for Eclipse
+# Acquiring Ardupilotone for Eclipse
 
-= Eclipse =
- # Download !ArduPilotOne.psf  [http://ardupilotone.googlecode.com/svn/trunk/ArduPilotOne.psf here]
- # Import the team settings file, this will import the svn repository
+## Eclipse 
+* Download **ArduPilotOne.psf** [here](http://ardupilotone.googlecode.com/svn/trunk/ArduPilotOne.psf)  
+* Import the team settings file, this will import the svn repository
