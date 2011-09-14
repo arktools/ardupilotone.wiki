@@ -1,2 +1,2 @@
 #Boat Assembly
-[[figures/boat.jpg]]
+[[figures/boat.png]]
