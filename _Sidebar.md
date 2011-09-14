@@ -1,6 +1,5 @@
 ## [Home] (/arktools/ardupilotone/wiki/Home)
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
-## [Documentation](/arktools/ardupilotone/wiki/Documentation)
 ## [Getting Started](/arktools/ardupilotone/wiki/GettingStarted)
 ## [Components] (/arktools/ardupilotone/wiki/Components)
 ***
@@ -29,6 +28,8 @@
 ***
 ## Hardware-In-Loop Testing
 ### [Arkscicos] (/arktools/ardupilotone/wiki/arkscicos)
+## Manual
+### [Radio Channel Modes](/arktools/ardupilotone/wiki/RadioChannelModes)
 ### [Troubleshooting] (/arktools/ardupilotone/wiki/TroubleShooting)
 ### [Debugging](/arktools/ardupilotone/wiki/Debug)
 ### [Enabling Debug Fuses](/arktools/ardupilotone/wiki/Fuses)
