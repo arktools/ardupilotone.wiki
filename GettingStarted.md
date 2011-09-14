@@ -6,7 +6,7 @@ Please follow the assembly guide for the **ArduPilotMega** at this page:
 #Different Vehicular Assemblies
 Since **ArduPilotOne** supports multiple types of vehicles, the following sites explain the assembly for each individual type:
 
- * Rover ([Assembly](RAssembly), [Configuration](RoverConfiguration))
+ * Rover ([Assembly](RoverAssembly), [Configuration](RoverConfiguration))
  * Plane ([Assembly](PlaneAssembly), [Configuration](PlaneConfiguration))
- * Quadrocopter ([Assembly](QuadAssembly), [Configuration](QuadConfiguration))
+ * Quadrotor ([Assembly](QuadrotorAssembly), [Configuration](QuadrotorConfiguration))
  * Boat ([Assembly](BoadAssembly), [Configuration](BoatConfiguration))
