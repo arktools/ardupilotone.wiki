@@ -16,8 +16,6 @@
 ## Goals for 1.0  
 * Close quadrotor navigation loop on top of the stabilization loop and test way-point navigation.
 
-***
-
 # Old Milestones  
 
 ## Common Code  
