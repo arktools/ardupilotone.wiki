@@ -1,22 +1,10 @@
 # [Home] (/arktools/ardupilotone/wiki/Home)
 ## [Getting Started](/arktools/ardupilotone/wiki/GettingStarted)
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
-***
 ## [[Rover]]
-### [Assembly](/arktools/ardupilotone/wiki/RAssembly)
-### [Configuration](/arktools/ardupilotone/wiki/RoverConfiguration) 
-*** 
 ## [[Plane]]
-### [Assembly](/arktools/ardupilotone/wiki/PlaneAssembly)
-### [Configuration](/arktools/ardupilotone/wiki/PlaneConfiguration)
-***
-## [[Quadcopter]] 
-### [Asembly](/arktools/ardupilotone/wiki/QuadAssembly)
-### [Configuration](/arktools/ardupilotone/wiki/QuadConfiguration)
-***
+## [[Quadcopter]]
 ## [[Boat]]
-### [Assembly](/arktools/ardupilotone/wiki/BoatAssembly)
-### [Configuration](/arktools/ardupilotone/wiki/BoatConfiguration)
 ***
 ## [[Installation]]
 ### [Eclipse](/arktools/ardupilotone/wiki/GetSoftwareEclipse)
