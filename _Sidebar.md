@@ -22,10 +22,6 @@
 ### [Eclipse](/arktools/ardupilotone/wiki/GetSoftwareEclipse)
 ### [Arduino](/arktools/ardupilotone/wiki/GetSoftwareArd)
 ### [Ground Station Software](/arktools/ardupilotone/wiki/GSSoftware)
-
-***
-## Hardware-In-Loop Testing
-### [Arkscicos] (/arktools/ardupilotone/wiki/arkscicos)
 ***
 ## Manual
 ### [Components] (/arktools/ardupilotone/wiki/Components)
