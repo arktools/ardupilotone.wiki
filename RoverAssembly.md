@@ -1,4 +1,4 @@
-#Rover Setup
+#Rover Assembly
 
 ###Sensors used:
 * GPS  
