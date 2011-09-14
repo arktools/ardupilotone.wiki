@@ -9,4 +9,4 @@ Since **ArduPilotOne** supports multiple types of vehicles, the following sites 
  * Rover ([Assembly](RoverAssembly), [Configuration](RoverConfiguration))
  * Plane ([Assembly](PlaneAssembly), [Configuration](PlaneConfiguration))
  * Quadrotor ([Assembly](QuadrotorAssembly), [Configuration](QuadrotorConfiguration))
- * Boat ([Assembly](BoadAssembly), [Configuration](BoatConfiguration))
+ * Boat ([Assembly](BoatAssembly), [Configuration](BoatConfiguration))
