@@ -1,4 +1,4 @@
-#Vehicle Configuration
+#Rover Configuration
 In order to configure your vehicle your have to make the appropriate changes in the config (.h files). Best practice is to take the **CarStampede.h** as an example and create your own config file, e.g. _myRover.h_.
 
 In order to use your configuration file you have to include it in the main project file _ardupilotone.pde_.
