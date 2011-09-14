@@ -1,7 +1,7 @@
 #Ground Station Software
 
 
-== Get it ==
+##Get it
 
 
-== Configuration ==
+##Configuration
