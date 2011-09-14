@@ -3,7 +3,7 @@
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
 ## [[Rover]]
 ## [[Plane]]
-## [[Quadcopter]]
+## [[Quadrotor]]
 ## [[Boat]]
 ***
 ## [[Installation]]
