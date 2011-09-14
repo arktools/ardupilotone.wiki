@@ -2,5 +2,5 @@
 ### [Configuration](RoverConfiguration)
 [[figures/stampede.jpg]]
 
-## Results
+## Example Test
 [[figures/distantWaypointTestMerge.png]]
