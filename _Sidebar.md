@@ -21,7 +21,6 @@
 ## Installation
 ### [Eclipse](/arktools/ardupilotone/wiki/GetSoftwareEclipse)
 ### [Arduino](/arktools/ardupilotone/wiki/GetSoftwareArd)
-### [QT Creator with CMake](/arktools/ardupilotone/wiki/GetQTCMake)
 ### [Ground Station Software](/arktools/ardupilotone/wiki/GSSoftware)
 ### [QGround Control](/arktools/ardupilotone/wiki/QGroundControl)
 ***
