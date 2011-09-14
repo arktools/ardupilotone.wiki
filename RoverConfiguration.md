@@ -13,9 +13,10 @@ The proposed position to include it is indicated with the following code snippet
 * Required Global Declarations  
 */
 ...
+
+```
+
 ```c++
-
-
 ## Example myRover.h
 ```
 /*
