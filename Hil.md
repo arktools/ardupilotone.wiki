@@ -1,3 +1,5 @@
+# Hardware-in-the-loop Testing
+
 [[figures/hil.png]]
 ### Arkscicos
 This software is used for hardware-in-the-loop simulation.
