@@ -16,9 +16,10 @@ The proposed position to include it is indicated with the following code snippet
 
 ```
 
-```c++
 ## Example myRover.h
-```
+
+```c++
+
 /*
  * myRover.h
  *
