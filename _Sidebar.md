@@ -1,17 +1,17 @@
-# [Home] (wiki/Home)
-# [RoadMap] (wiki/RoadMap)
+# [Home] (Home)
+# [RoadMap] (RoadMap)
 # [Documentation] (wiki/Documentation)
-# [Getting Started](wiki/GettingStarted)
+# [Getting Started](GettingStarted)
 # [Components] (Components)
 # Rover
-## [Assembly](RAssembly)
-## [Configuration](RoverConfiguration)
-## Plane
-## [Assembly](PlaneAssembly)
-## [Configuration](PlaneConfiguration)
-## Quadcopter
-## [Asembly](QuadAssembly)
-## [Configuration](QuadConfiguration)
+  ## [Assembly](RAssembly)
+  ## [Configuration](RoverConfiguration)
+  ## Plane
+  ## [Assembly](PlaneAssembly)
+  ## [Configuration](PlaneConfiguration)
+  ## Quadcopter
+  ## [Asembly](QuadAssembly)
+  ## [Configuration](QuadConfiguration)
 # Boat
 ## [Assembly](BoatAssembly)
 ## [Configuration](BoatConfiguration)
