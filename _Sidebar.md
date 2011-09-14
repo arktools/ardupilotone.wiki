@@ -1,5 +1,5 @@
-## [[Home]]
-## [RoadMap] (wiki/RoadMap)
+## [RoadMap] (/Home)
+## [RoadMap] (/RoadMap)
 ## [Documentation] (wiki/Documentation)
 ## [Getting Started](GettingStarted)
 ## [Components] (Components)
@@ -10,8 +10,8 @@
 ### [Assembly](PlaneAssembly)
 ### [Configuration](PlaneConfiguration)
 ## Quadcopter  
-### [Asembly](QuadAssembly)
-### [Configuration](QuadConfiguration)
+## [Asembly](QuadAssembly)
+## [Configuration](QuadConfiguration)
 ## Boat  
 ### [Assembly](BoatAssembly)
 ### [Configuration](BoatConfiguration)
