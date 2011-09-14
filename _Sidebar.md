@@ -33,3 +33,4 @@
 ### [Troubleshooting] (/arktools/ardupilotone/wiki/TroubleShooting)
 ### [Debugging](/arktools/ardupilotone/wiki/Debug)
 ### [Enabling Debug Fuses](/arktools/ardupilotone/wiki/Fuses)
+### [Hardware-in-the-loop Testing] (/arktools/ardupilotone/wiki/HIL)
