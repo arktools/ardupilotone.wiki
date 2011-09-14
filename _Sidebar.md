@@ -2,28 +2,28 @@
 ## [Getting Started](/arktools/ardupilotone/wiki/GettingStarted)
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
 ***
-## Rover  
+## [[Rover]]
 ### [Assembly](/arktools/ardupilotone/wiki/RAssembly)
 ### [Configuration](/arktools/ardupilotone/wiki/RoverConfiguration) 
 *** 
-## Plane  
+## [[Plane]]
 ### [Assembly](/arktools/ardupilotone/wiki/PlaneAssembly)
 ### [Configuration](/arktools/ardupilotone/wiki/PlaneConfiguration)
 ***
-## Quadcopter  
+## [[Quadcopter]] 
 ### [Asembly](/arktools/ardupilotone/wiki/QuadAssembly)
 ### [Configuration](/arktools/ardupilotone/wiki/QuadConfiguration)
 ***
-## Boat  
+## [[Boat]]
 ### [Assembly](/arktools/ardupilotone/wiki/BoatAssembly)
 ### [Configuration](/arktools/ardupilotone/wiki/BoatConfiguration)
 ***
-## Installation
+## [[Installation]]
 ### [Eclipse](/arktools/ardupilotone/wiki/GetSoftwareEclipse)
 ### [Arduino](/arktools/ardupilotone/wiki/GetSoftwareArd)
 ### [Ground Station Software](/arktools/ardupilotone/wiki/GSSoftware)
 ***
-## Manual
+## [[Manual]]
 ### [Components] (/arktools/ardupilotone/wiki/Components)
 ### [Radio Channel Modes](/arktools/ardupilotone/wiki/RadioChannelModes)
 ### [Troubleshooting] (/arktools/ardupilotone/wiki/TroubleShooting)
