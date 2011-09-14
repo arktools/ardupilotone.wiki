@@ -1,7 +1,6 @@
 # [Home] (/arktools/ardupilotone/wiki/Home)
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
 ## [Getting Started](/arktools/ardupilotone/wiki/GettingStarted)
-## [Components] (/arktools/ardupilotone/wiki/Components)
 ***
 ## Rover  
 ### [Assembly](/arktools/ardupilotone/wiki/RAssembly)
@@ -30,6 +29,7 @@
 ### [Arkscicos] (/arktools/ardupilotone/wiki/arkscicos)
 ***
 ## Manual
+### [Components] (/arktools/ardupilotone/wiki/Components)
 ### [Radio Channel Modes](/arktools/ardupilotone/wiki/RadioChannelModes)
 ### [Troubleshooting] (/arktools/ardupilotone/wiki/TroubleShooting)
 ### [Debugging](/arktools/ardupilotone/wiki/Debug)
