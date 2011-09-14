@@ -3,7 +3,7 @@
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
 ## [[Installation]]
 ## [[Manual]]
-### [Troubleshooting] (/arktools/ardupilotone/wiki/TroubleShooting)
+## [Troubleshooting] (/arktools/ardupilotone/wiki/TroubleShooting)
 ***
 ## [[Rover]]
 ## [[Plane]]
