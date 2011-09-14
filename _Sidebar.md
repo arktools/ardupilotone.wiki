@@ -27,8 +27,7 @@
 ### [Ground Station Software](/arktools/ardupilotone/wiki/GSSoftware)
 ### [QGround Control](/arktools/ardupilotone/wiki/QGroundControl)
 ***
-## [Hardware-In-Loop Testing](/arktools/ardupilotone/wiki/HILTesting)
-### [Software](/arktools/ardupilotone/wiki/HILSoftware)
+## Hardware-In-Loop Testing
 ### [Arkscicos] (/arktools/ardupilotone/wiki/arkscicos)
 ### [Troubleshooting] (/arktools/ardupilotone/wiki/TroubleShooting)
 ### [Debugging](/arktools/ardupilotone/wiki/Debug)
