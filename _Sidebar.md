@@ -4,14 +4,14 @@
 ## [Getting Started](GettingStarted)
 ## [Components] (Components)
 ## Rover  
-  ### [Assembly](RAssembly)
-  ### [Configuration](RoverConfiguration)  
-  ### Plane  
-  ### [Assembly](PlaneAssembly)
-  ### [Configuration](PlaneConfiguration)
-  ### Quadcopter  
-  ## [Asembly](QuadAssembly)
-  ## [Configuration](QuadConfiguration)
+### [Assembly](RAssembly)
+### [Configuration](RoverConfiguration)  
+### Plane  
+### [Assembly](PlaneAssembly)
+### [Configuration](PlaneConfiguration)
+### Quadcopter  
+## [Asembly](QuadAssembly)
+## [Configuration](QuadConfiguration)
 # Boat  
 ## [Assembly](BoatAssembly)
 ## [Configuration](BoatConfiguration)
