@@ -1,5 +1,4 @@
 #Rover Assembly
-[[figures/stampede.jpg]]
 
 ###Sensors used:
 * GPS  
@@ -19,3 +18,5 @@ The following diagram shows how to connect your RC components to the ArduPilotMe
 ![No Image](figures/IMG_5884_small.jpg)  
 
 The picture does not show the compass which usually sits on the I2C-port in the upper left corner. Connected cables from left to right: rc receiver mode channel, rc receiver throttle channel, rc receiver steering channel, output to speed controller, output to steering servo.
+
+[[figures/stampede.jpg]]
