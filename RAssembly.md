@@ -9,7 +9,7 @@
 ##Connecting your RC  
 The following diagram shows how to connect your RC components to the ArduPilotMega.  
 
-![No Image](http://ardupilotone.googlecode.com/svn/images/ArduPilotOne_RC_Rover.jpg)
+![No Image](figures/ArduPilotOne_RC_Rover.jpg)
 
 **Please note** that his setup assumes that your speed controller is able to power the autopilot. **Most rovers speed controllers will not supply the necessary current to power the ardupilot**, sensors, and steering servos. This will result in brown outs during times of high steering usage. To avoid this problem it is recommended to desolder the SJ1 jumper and use a 7.2 volt (2 cell) lipo battery to power the autopilot.
 
