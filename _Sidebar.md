@@ -1,6 +1,6 @@
 * [Home] (Home)
 * [RoadMap] (RoadMap)
-* [Documentation] (Documentation)
+* [Documentation] (wiki/Documentation)
 * [Getting Started](GettingStarted)
 * [Components] (Components)
 * Rover
