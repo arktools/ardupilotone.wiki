@@ -1,4 +1,4 @@
-## [Home] (wiki)
+## [Home] (Home)
 ## [RoadMap] (wiki/RoadMap)
 ## [Documentation] (wiki/Documentation)
 ## [Getting Started](GettingStarted)
