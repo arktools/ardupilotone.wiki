@@ -1,6 +1,6 @@
 #Completing the **ArduPilotMega** hardware
 
-Please follow the assembly guide for the !ArduPilotMega at this page:
+Please follow the assembly guide for the **ArduPilotMega** at this page:
 [http://code.google.com/p/ardupilot-mega/wiki/Assembly](http://code.google.com/p/ardupilot-mega/wiki/Assembly)
 
 #Different Vehicular Assemblies
