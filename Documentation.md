@@ -1,4 +1,4 @@
-= Radio Channel Modes =
+# Radio Channel Modes
 
  * RC_MODE_IN:The user can send signals with the remote controller (i.e. bank angle for a quad)
 
