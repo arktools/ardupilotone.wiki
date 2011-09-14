@@ -9,6 +9,6 @@ Solutions to some common problems:
 Since there is no callibration tool for your remote control (yet) you have to make sure to set your trim correctly on your remote control. It is recommended to use no trim if possible.
 
 
-## Quadrocopter 
+## Quadrotor 
 ## Plane 
 ## Boat  
