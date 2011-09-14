@@ -1,6 +1,6 @@
 ## [[Home]]
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
-## [Documentation] (wiki/Documentation)
+## [Documentation](wiki/Documentation)
 ## [Getting Started](GettingStarted)
 ## [Components] (Components)
 ## Rover  
