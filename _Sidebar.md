@@ -29,7 +29,7 @@
 ***
 ## [Hardware-In-Loop Testing](/arktools/ardupilotone/wiki/HILTesting)
 ### [Software](/arktools/ardupilotone/wiki/HILSoftware)
-### [Mavsim] (/arktools/ardupilotone/wiki/Mavsim)
+### [Arkscicos] (/arktools/ardupilotone/wiki/arkscicos)
 ### [Troubleshooting] (/arktools/ardupilotone/wiki/TroubleShooting)
 ### [Debugging](/arktools/ardupilotone/wiki/Debug)
 ### [Enabling Debug Fuses](/arktools/ardupilotone/wiki/Fuses)
