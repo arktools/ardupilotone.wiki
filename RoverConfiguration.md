@@ -3,21 +3,21 @@ In order to configure your vehicle your have to make the appropriate changes in 
 
 In order to use your configuration file you have to include it in the main project file _ardupilotone.pde_.
 
-The proposed position to include it is indicated with the following code snippet: 
-{{{
+The proposed position to include it is indicated with the following code snippet:  
+
+```c++
 ...
-// Vehicle Configuration
-#include "myRover.h"
-
-/*
- * Required Global Declarations
- */
+// Vehicle Configuration  
+#include "myRover.h"  
+/*  
+* Required Global Declarations  
+*/
 ...
-}}}
+```
 
 
-= Example myRover.h =
-{{{
+## Example myRover.h
+```
 /*
  * myRover.h
  *
@@ -88,4 +88,4 @@ static const float throttleDFCut = 3.0;
 
 #endif /* CNIROVER_H_ */
 
-}}}
+```
