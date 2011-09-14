@@ -1,5 +1,5 @@
-= Arduino =
- # Clone the repository using svn as shown here: http://code.google.com/p/ardupilotone/source/checkout
- # Download the [http://arduino.cc/en/Main/Software Arduino IDE]
- # Go to File > Preferences
- # Set your sketchbook folder to the repository
+# Arduino  
+* Clone the repository using svn as shown here: [Google Code](http://code.google.com/p/ardupilotone/source/checkout)  
+* Download the [Arduino IDE](http://arduino.cc/en/Main/Software)  
+* Go to File > Preferences  
+* Set your sketchbook folder to the repository  
