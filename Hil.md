@@ -7,10 +7,10 @@ This software is used for hardware-in-the-loop simulation.
 [[figures/designLoop.png]]
 
 ### Rover
-[Rover HIL Video](http://www.youtube.com/watch?v=ddysKBCKTSw)
+[Rover Hardware-in-the-loop Video](http://www.youtube.com/watch?v=ddysKBCKTSw)
 
 ### Plane
-[Plane HIL Video](http://www.youtube.com/watch?v=ddysKBCKTSw)
+[Plane Hardware-in-the-loop Video](http://youtu.be/vvya5Nmpf_8)
 
 ### Quadrotor
-[Quadrotor HIL Video](http://youtu.be/vvya5Nmpf_8)
+[Quadrotor Software-in-the-loop Video](http://youtu.be/vvya5Nmpf_8)
