@@ -1,10 +1,14 @@
 # Hardware-in-the-loop Testing
 
 [[figures/hil.png]]
-### Arkscicos
+[[figures/designLoop.png]]
+
+## Arkscicos
 This software is used for hardware-in-the-loop simulation.
 [Arkscicos] (https://github.com/arktools/arkscicos)
-[[figures/designLoop.png]]
+
+
+## Videos
 
 ### Rover
 [Rover Hardware-in-the-loop Video](http://www.youtube.com/watch?v=ddysKBCKTSw)
