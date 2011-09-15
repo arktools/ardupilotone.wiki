@@ -1,7 +1,7 @@
 # [Home] (/arktools/ardupilotone/wiki/Home)
 ## [Getting Started](/arktools/ardupilotone/wiki/GettingStarted)
 ***
-## [[Rover]]
+## [Rover (ArduRover)](Rover)
 ## [[Plane]]
 ## [[Quadrotor]]
 ## [[Boat]]
