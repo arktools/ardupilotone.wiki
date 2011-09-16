@@ -5,7 +5,7 @@ ArduPilotOne is the underlying library employed for all the vehicles. Preconfigu
 [[figures/testBed.jpg]]
 
 ##History
-It started as an object oriented (C++) branch of ArduPilotMega. It provides an abstraction layer between the different modules of the autopilot so that they can be shared among different vehicle types. After several discussions, we on the development team choose not to use it as a base for ArduPilotMega and ArduCopter. Think of it more as ArduPilotMega++ if you like.
+It started as an object oriented (C++) branch of ArduPilotMega. It provides an abstraction layer between the different modules of the autopilot so that they can be shared among different vehicle types. After several discussions, we on the development team choose not to use it as a base for ArduPlane and ArduCopter. Think of it more as ArduPilotMega++ if you like. It still uses all the core ArduPilotMega libraries.
 
 ##Features
 Currently ArduPilotOne supports: rover(full autopilot), quad (manual flight), boat(full autopilot, not yet tested), plane(full autopilot, not yet tested)
