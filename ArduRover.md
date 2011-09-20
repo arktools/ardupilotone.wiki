@@ -1,4 +1,5 @@
-#[[figures/ardu_rover_logo.png]]
+#ArduRover
+[[figures/ardu_rover_logo.png]]
 
 ### [Assembly](RoverAssembly)
 ### [Configuration](RoverConfiguration)
