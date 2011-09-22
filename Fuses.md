@@ -8,6 +8,10 @@ _Note: This section assumes you have the required hardware prescribed on the mai
 
 ##Procedure
   * Separate the ArduPilotMega (APM) and Oilpan boards 
-     [https://lh3.googleusercontent.com/-zYcpyRB4AWk/Tl_RUL6PcrI/AAAAAAAAANY/08xCFA_Q2hk/s1280/P1010498.JPG]
+     [[https://lh3.googleusercontent.com/-zYcpyRB4AWk/Tl_RUL6PcrI/AAAAAAAAANY/08xCFA_Q2hk/s1280/P1010498.JPG]]
   * Locate the SPI header on the APM board 
-     [https://lh3.googleusercontent.com/-32MJEn6IVxk/Tl_RP9Qoz-I/AAAAAAAAANY/e1sGu83Mi7g/s1440/avrisp.jpg]
+     [[https://lh3.googleusercontent.com/-32MJEn6IVxk/Tl_RP9Qoz-I/AAAAAAAAANY/e1sGu83Mi7g/s1440/avrisp.jpg]]
+
+##Advaned Section
+  * How to calculate your AVR Fuses [[http://www.engbedded.com/fusecalc/]]
+  * Watch out setting lfuse, DO NOT CHANGE THE CLOCK FREQUENCY!! If you do this we were only able to recover the device through the jtag ice mkii cn debugger using the -U lfuse:w:0xc2:m command for the 1280/2560 chips.
