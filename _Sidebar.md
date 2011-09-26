@@ -5,6 +5,7 @@
 ## [[Plane]]
 ## [[Quadrotor]]
 ## [[Boat]]
+## [[Tank]]
 ### [Hardware-in-the-loop Testing] (/arktools/ardupilotone/wiki/HIL)
 ***
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
