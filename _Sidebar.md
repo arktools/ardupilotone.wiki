@@ -4,8 +4,8 @@
 ## [ArduRover](/arktools/ardupilotone/wiki/ArduRover)
 ## [[Plane]]
 ## [[Quadrotor]]
-## [[Boat]]
-## [[Tank]]
+## [[ArduBoat]]
+## [[ArduTank]]
 ### [Hardware-in-the-loop Testing] (/arktools/ardupilotone/wiki/HIL)
 ***
 ## [RoadMap] (/arktools/ardupilotone/wiki/RoadMap)
