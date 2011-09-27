@@ -15,3 +15,4 @@ _Note: This section assumes you have the required hardware prescribed on the mai
 ##Advaned Section
   * How to calculate your AVR Fuses [[http://www.engbedded.com/fusecalc/]]
   * Watch out setting lfuse, DO NOT CHANGE THE CLOCK FREQUENCY!! If you do this we were only able to recover the device through the jtag ice mkii cn debugger using the -U lfuse:w:0xc2:m command for the 1280/2560 chips.
+  * To reset to the default fuses use: -U hfuse:w:0xda:m
