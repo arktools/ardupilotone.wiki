@@ -16,7 +16,7 @@ This isn't meant to compete with ArduCopter, ArduPlane, it is simply a different
 
 1. There is no command line mode.
 
-1. You must run it with a ground station talking mavlink. If a mavlink packet is not received by the vehicle from the ground station it will go into a failsafe mode.
+1. You must run it with a ground station talking mavlink (unless you set heartbeat_timeout = 0). If a mavlink packet is not received by the vehicle from the ground station within the heartbeat_timeout period, it will go into a failsafe mode.
 
 1. The main ardupilotone.pde sketch is meant as a template. You can easily copy it and modify it to your liking in a different sketch.
 
