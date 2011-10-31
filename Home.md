@@ -24,5 +24,5 @@ This isn't meant to compete with ArduCopter, ArduPlane, it is simply a different
 
 1. Feel free to make your own vehicle config file for your specific vehicle, you can use the others as a template.
 
-##Power Point Presentations
-1. power point presentation: [[https://github.com/downloads/arktools/ardupilotone/APO-jgoppert-10-31-11.pptx]]
+##Presentations
+1. APO Introduction: [[https://github.com/downloads/arktools/ardupilotone/APO-jgoppert-10-31-11.pptx]]
