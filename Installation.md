@@ -1,4 +1,4 @@
-### [CMake Command Line Install](/arktools/ardupilotone/wiki/BuildingWithCMake)
+### [CMake Command Line Install](/arktools/ardupilotone/wiki/Building-with-CMake)
 ### [Eclipse](/arktools/ardupilotone/wiki/GetSoftwareEclipse)
 ### [CMake Qt Creator](/arktools/ardupilotone/wiki/CMakeQT)
 ### [Arduino](/arktools/ardupilotone/wiki/GetSoftwareArd)
