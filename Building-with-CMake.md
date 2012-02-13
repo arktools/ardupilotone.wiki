@@ -1,5 +1,5 @@
 ## Download arduino
-    wget http://arduino.googlecode.com/files/arduino-0023.tgz -O tmp/arduino-0023.tgz
+    wget http://arduino.googlecode.com/files/arduino-0023.tgz -O /tmp/arduino-0023.tgz
     sudo tar xvzf /tmp/arduino-0023.tgz -C /usr/local/share
     
 ## Download ardupilotone
