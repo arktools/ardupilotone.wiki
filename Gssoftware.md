@@ -13,6 +13,8 @@
    ./release/qgroundcontrol
 
 ## Connect Autopilot
-1. Click connect link.
-1. Select port of FTDI cable.
+Click connect link.
+Settings:
+1. Serial Port: of FTDI cable (e.g. /dev/ttyUSB)
 1. Select emit heartbeat option.
+1. Baud Rate: 115200
