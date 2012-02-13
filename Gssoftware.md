@@ -15,6 +15,7 @@
 ## Connect Autopilot
 Click connect link.
 Settings:
+
 1. Serial Port: of FTDI cable (e.g. /dev/ttyUSB)
 1. Select emit heartbeat option.
 1. Baud Rate: 115200
