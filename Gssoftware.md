@@ -8,3 +8,11 @@
     qmake
     make
     
+## Start QGroundControl
+   cd ~/Projects/qgroundcontrol
+   ./release/qgroundcontrol
+
+## Connect Autopilot
+1. Click connect link.
+1. Select port of FTDI cable.
+1. Select emit heartbeat option.
