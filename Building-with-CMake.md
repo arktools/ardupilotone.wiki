@@ -10,6 +10,7 @@
 ## Configure CMake and build
 PORT is the usb of the FTDI cable connect to the autopilot.
 BOARD is mega for (1280) and mega2560 for (2560)
+
     mkdir build
     cd build
     cmake .. -DBOARD=mega -DARDUINO_SDK_PATH=/usr/local/share/arduino-0023 -DPORT=/dev/ttyUSB0
