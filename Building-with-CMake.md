@@ -3,7 +3,7 @@
     sudo tar xvzf /tmp/arduino-0023.tgz -C /usr/local/share
     
 ## Download ardupilotone
-    mkdir -P ~/Projects
+    mkdir -p ~/Projects
     cd ~/Projects
     git clone git://github.com/arktools/ardupilotone.git
 
