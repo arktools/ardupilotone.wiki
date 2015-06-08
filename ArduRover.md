@@ -1,5 +1,4 @@
 #ArduRover
-test
 [[figures/ardu_rover_logo.png]]
 
 ### [Assembly](RoverAssembly)
